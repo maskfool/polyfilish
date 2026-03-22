@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@theme {
+  --color-error-container: #9f0519;
+  --color-on-tertiary-container: #5f3700;
+  --color-surface-container-highest: #23262a;
+  --color-tertiary: #ffcb97;
+  --color-tertiary-container: #ffb86c;
+  --color-secondary-dim: #b48aef;
+  --color-error: #ff716c;
+  --color-tertiary-dim: #f0ab60;
+  --color-on-tertiary-fixed: #432500;
+  --color-outline-variant: #46484b;
+  --color-inverse-on-surface: #535559;
+  --color-secondary: #c197fe;
+  --color-primary-dim: #15a4ff;
+  --color-primary: #5eb4ff;
+  --color-surface-tint: #5eb4ff;
+  --color-primary-container: #2aa7ff;
+  --color-on-secondary-fixed: #451a7c;
+  --color-tertiary-fixed: #ffb86c;
+  --color-primary-fixed: #2aa7ff;
+  --color-surface-container-lowest: #000000;
+  --color-primary-fixed-dim: #0099f0;
+  --color-on-surface-variant: #aaabaf;
+  --color-on-primary: #003151;
+  --color-inverse-surface: #f9f9fd;
+  --color-on-error: #490006;
+  --color-surface-container-low: #111417;
+  --color-surface: #0c0e11;
+  --color-on-secondary-container: #dfc6ff;
+  --color-surface-container: #171a1d;
+  --color-tertiary-fixed-dim: #f0ab60;
+  --color-background: #0c0e11;
+  --color-secondary-container: #593090;
+  --color-on-primary-fixed: #000000;
+  --color-on-tertiary-fixed-variant: #6c3f00;
+  --color-on-tertiary: #6c3e00;
+  --color-on-background: #f9f9fd;
+  --color-on-primary-container: #00253f;
+  --color-surface-container-high: #1d2024;
+  --color-on-error-container: #ffa8a3;
+  --color-on-primary-fixed-variant: #002e4d;
+  --color-secondary-fixed: #e0c7ff;
+  --color-surface-bright: #292c31;
+  --color-error-dim: #d7383b;
+  --color-on-secondary-fixed-variant: #633b9b;
+  --color-outline: #747579;
+  --color-inverse-primary: #00639e;
+  --color-secondary-fixed-dim: #d5b6ff;
+  --color-surface-variant: #23262a;
+  --color-on-secondary: #3d0e74;
+  --color-surface-dim: #0c0e11;
+  --color-on-surface: #f9f9fd;
+
+  --font-family-headline: "Space Grotesk", sans-serif;
+  --font-family-body: "Inter", sans-serif;
+  --font-family-label: "Inter", sans-serif;
+  --font-family-mono: "JetBrains Mono", monospace;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.glass-panel {
+  backdrop-filter: blur(20px);
+  background-color: rgba(29, 32, 36, 0.6);
+}
+
+.hide-scrollbar::-webkit-scrollbar,
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0c0e11;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #46484b26;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scroll-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Monaco editor overrides */
+.monaco-editor .margin,
+.monaco-editor .monaco-editor-background {
+  background-color: #0c0e11 !important;
+}
+
+/* Line highlight for execution */
+.execution-highlight {
+  background-color: rgba(94, 180, 255, 0.1) !important;
+  border-left: 2px solid #5eb4ff !important;
+}
+
+.execution-highlight-done {
+  background-color: rgba(42, 167, 255, 0.05) !important;
+}
+
+/* Event loop line highlighting in Monaco */
+.line-highlight-sync {
+  background-color: rgba(94, 180, 255, 0.15) !important;
+  border-left: 3px solid #5eb4ff !important;
+}
+
+.line-highlight-micro {
+  background-color: rgba(193, 151, 254, 0.15) !important;
+  border-left: 3px solid #c197fe !important;
+}
+
+.line-highlight-macro {
+  background-color: rgba(255, 203, 151, 0.15) !important;
+  border-left: 3px solid #ffcb97 !important;
+}
+
+.line-glyph-active {
+  background-color: #5eb4ff;
+  border-radius: 50%;
+  width: 6px !important;
+  height: 6px !important;
+  margin-top: 7px;
+  margin-left: 4px;
+}
+
+/* Code glow effect */
+.code-glow {
+  text-shadow: 0 0 8px rgba(94, 180, 255, 0.3);
+}
+
+/* Dot grid background for code editor */
+.code-editor-bg {
+  background-image: radial-gradient(circle at 2px 2px, #1d2024 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Event loop animations */
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 8px rgba(94, 180, 255, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(94, 180, 255, 0.6); }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+.animate-pop-in {
+  animation: popIn 0.2s ease-out;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
